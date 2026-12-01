@@ -1,0 +1,46 @@
+export const lessons=[
+{id:"fundamentos",title:"Fundamentos de informática",unit:1,cards:[
+["informatica","¿Qué es la informática?","Tratamiento automático de la información."],
+["origen","¿De qué palabras procede informática?","Información y automática."],
+["sistema","¿Qué es un sistema informático?","Conjunto de hardware y software que permite tratar la información."],
+["hardware","¿Qué es el hardware?","Parte física de un sistema informático."],
+["software","¿Qué es el software?","Componentes lógicos: instrucciones, programas y aplicaciones."],
+["instruccion","¿Qué es una instrucción?","Orden que realiza una acción."],
+["programa","¿Qué es un programa?","Conjunto organizado de instrucciones."],
+["aplicacion","¿Qué es una aplicación?","Software destinado a una finalidad concreta."],
+["dato","¿Qué diferencia hay entre dato e información?","Un dato representa un valor; al interpretarlo obtenemos información y conocimiento."]]},
+{id:"generaciones",title:"Generaciones de ordenadores",unit:1,cards:[
+["g1","Primera generación: tecnología y fechas","Válvulas de vacío, 1940–1958."],
+["g2","Segunda generación: tecnología y fechas","Transistores, 1958–1964."],
+["g3","Tercera generación: tecnología y fechas","Circuitos integrados, 1964–1971."],
+["g4","Cuarta generación: tecnología y fechas","Microprocesadores, 1971–1988."],
+["g5","Quinta generación: tecnología y fechas","Inteligencia artificial, 1988–actualidad."],
+["car1","Características de la primera generación","Gran tamaño, consumo elevado, lenguaje máquina, uso científico y militar."],
+["alm1","Soportes de la primera generación","Tarjetas perforadas, cintas y tambores magnéticos."],
+["car2","Ventajas y lenguajes de la segunda generación","Menor tamaño y consumo; COBOL y FORTRAN."],
+["ci","¿Qué es un circuito integrado?","Conjunto de componentes electrónicos integrados en un chip."],
+["car3","Ventajas de la tercera generación","Menor coste y tamaño, mayor capacidad; multiprogramación y redes."],
+["micro","¿Qué diferencia un microprocesador de otros circuitos integrados?","Realiza las funciones de una CPU; otros chips pueden almacenar datos o gestionar señales."],
+["eniac","¿Qué era ENIAC?","Ordenador electrónico de primera generación que utilizaba miles de válvulas de vacío."],
+["experto","¿Qué es un sistema experto?","Sistema de IA que utiliza conocimientos de especialistas y reglas para obtener conclusiones."],
+["aprende","¿Necesita aprender automáticamente un sistema experto clásico?","No; puede aplicar reglas y conocimientos previamente introducidos."]]},
+{id:"historia",title:"Antecedentes históricos",unit:1,cards:[
+["abaco","Dispositivo de cálculo más antiguo de los apuntes","Ábaco."],
+["napier","John Napier (1617)","Varillas para facilitar multiplicaciones y divisiones."],
+["pascal","Blaise Pascal (1642)","Calculadora mecánica para sumar y restar."],
+["leibniz","Leibniz (1672)","Calculadora mecánica para las cuatro operaciones básicas."],
+["babbage","Charles Babbage (1822)","Máquina diferencial para automatizar cálculos de polinomios."],
+["hollerith","Herman Hollerith (1879, según apuntes)","Lectora de tarjetas perforadas; censo estadounidense."],
+["ibm","¿Qué significa IBM?","International Business Machines (1924, según apuntes)."],
+["abc","¿Qué era el ABC?","Atanasoff-Berry Computer, dispositivo electrónico digital de cálculo; Atanasoff y Berry."]]}];
+export const quiz=[
+["¿Qué es ENIAC?",["Una válvula","Un ordenador de primera generación","Un transistor"],1],
+["¿Qué relación existe entre microprocesador y circuito integrado?",["Son sinónimos","Todo circuito integrado es una CPU","Un microprocesador es un tipo de circuito integrado"],2],
+["¿Qué generación introdujo los transistores?",["Primera","Segunda","Tercera"],1],
+["¿Qué necesita un sistema experto clásico?",["Conocimientos y reglas","Aprender siempre automáticamente","Un robot físico"],0],
+["¿Quién diseñó la máquina diferencial?",["Pascal","Hollerith","Babbage"],2],
+["¿Qué es el software?",["Parte física","Componentes lógicos","Solo aplicaciones web"],1],
+["¿Qué lenguajes se asocian a la segunda generación?",["COBOL y FORTRAN","Java y Python","HTML y CSS"],0],
+["¿Qué tecnología caracteriza la cuarta generación?",["Circuitos integrados","Microprocesadores","Válvulas"],1],
+["¿Qué inventó Hollerith?",["Lectora de tarjetas perforadas","Ábaco","Máquina diferencial"],0]];
+export const pending=["Arquitectura, CPU y buses","Memorias y periféricos","Representación de información y conversiones","Aritmética binaria y unidades","Software y lenguajes","Tema 2 · Hardware","Tema 3 · Virtualización"];
