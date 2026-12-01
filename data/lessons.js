@@ -30,9 +30,11 @@ export const lessons=[
 ["pascal","Blaise Pascal (1642)","Calculadora mecánica para sumar y restar."],
 ["leibniz","Leibniz (1672)","Calculadora mecánica para las cuatro operaciones básicas."],
 ["babbage","Charles Babbage (1822)","Máquina diferencial para automatizar cálculos de polinomios."],
-["hollerith","Herman Hollerith (1879, según apuntes)","Lectora de tarjetas perforadas; censo estadounidense."],
+["hollerith","Herman Hollerith (1879, según apuntes)","Lectora de tarjetas perforadas; censo estadounidense de 1890."],
 ["ibm","¿Qué significa IBM?","International Business Machines (1924, según apuntes)."],
-["abc","¿Qué era el ABC?","Atanasoff-Berry Computer, dispositivo electrónico digital de cálculo; Atanasoff y Berry."]]}];
+["abc","¿Qué era el ABC?","Atanasoff-Berry Computer, dispositivo electrónico digital de cálculo; Atanasoff y Berry."]]},
+{"id":"arquitectura","title":"Arquitectura, CPU y buses","unit":1,"cards":[["von","¿Qué caracteriza la arquitectura de Von Neumann?","Datos e instrucciones comparten memoria."],["cpu","¿Qué significa CPU y qué hace?","Central Processing Unit: controla y ejecuta operaciones."],["uc","¿Qué hace la UC?","Coordina y controla la ejecución de instrucciones."],["ual","¿Qué hace la UAL?","Realiza operaciones aritméticas y lógicas."],["registros","¿Para qué sirven los registros?","Almacenan temporalmente información dentro de la CPU."],["reloj","¿Qué hace el generador de reloj?","Genera señales para sincronizar las operaciones."],["bus","¿Qué es un bus?","Conjunto de vías de comunicación entre componentes."],["busdatos","¿Qué transporta el bus de datos?","Datos e instrucciones."],["busdir","¿Qué transporta el bus de direcciones?","Direcciones de memoria o de dispositivos."],["buscontrol","¿Qué transporta el bus de control?","Señales de control, como lectura o escritura."]]},
+{"id":"memorias","title":"Memorias y periféricos","unit":1,"cards":[["ram","¿Qué significa RAM?","Random Access Memory."],["rom","¿Qué significa ROM?","Read Only Memory."],["ramcar","Características y función de la RAM","Volátil, lectura y escritura; programas y datos en uso."],["romcar","Características y función de la ROM clásica","No volátil, solo lectura; instrucciones permanentes de arranque."],["volatil","¿Qué significa volátil?","Pierde su contenido al dejar de recibir alimentación."],["cargar","¿Por qué se cargan programas en RAM?","Para que la CPU acceda a sus instrucciones y datos durante la ejecución."],["romactual","¿Dónde suele almacenarse el firmware BIOS/UEFI moderno?","En memoria flash reprogramable."],["entrada","Ejemplos de periféricos de entrada","Teclado, ratón, escáner y micrófono."],["salida","Ejemplos de periféricos de salida","Monitor, impresora y altavoces."],["es","Ejemplos de periféricos de entrada/salida","Tarjeta de red, disco duro, pantalla táctil y módem."],["red","¿Por qué una tarjeta de red es de E/S?","Envía y recibe información."],["disco","¿Por qué un disco duro es de E/S?","Permite leer y escribir datos."],["unidades","¿Qué hace la unidad de entrada/salida?","Gestiona la comunicación con los periféricos."],["soporte","Diferencia entre periférico y soporte","La lectora de DVD es el periférico; el DVD es el soporte de información."]]}];
 export const quiz=[
 ["¿Qué es ENIAC?",["Una válvula","Un ordenador de primera generación","Un transistor"],1],
 ["¿Qué relación existe entre microprocesador y circuito integrado?",["Son sinónimos","Todo circuito integrado es una CPU","Un microprocesador es un tipo de circuito integrado"],2],
@@ -42,5 +44,17 @@ export const quiz=[
 ["¿Qué es el software?",["Parte física","Componentes lógicos","Solo aplicaciones web"],1],
 ["¿Qué lenguajes se asocian a la segunda generación?",["COBOL y FORTRAN","Java y Python","HTML y CSS"],0],
 ["¿Qué tecnología caracteriza la cuarta generación?",["Circuitos integrados","Microprocesadores","Válvulas"],1],
-["¿Qué inventó Hollerith?",["Lectora de tarjetas perforadas","Ábaco","Máquina diferencial"],0]];
-export const pending=["Arquitectura, CPU y buses","Memorias y periféricos","Representación de información y conversiones","Aritmética binaria y unidades","Software y lenguajes","Tema 2 · Hardware","Tema 3 · Virtualización"];
+["¿Qué inventó Hollerith?",["Lectora de tarjetas perforadas","Ábaco","Máquina diferencial"],0],
+["¿Qué caracteriza Von Neumann?",["Memorias separadas","Memoria compartida para datos e instrucciones","Ausencia de memoria"],1],
+["¿Qué componente coordina instrucciones?",["UAL","Reloj","UC"],2],
+["¿Qué componente calcula?",["UAL","UC","ROM"],0],
+["¿Qué componente sincroniza operaciones?",["Registros","Reloj","Bus de datos"],1],
+["¿Qué bus indica dónde leer?",["Control","Datos","Direcciones"],2],
+["¿Qué bus transmite una orden de escritura?",["Control","Direcciones","Datos"],0],
+["¿Qué memoria es volátil?",["ROM","RAM","Ambas"],1],
+["¿Qué memoria clásica es de solo lectura?",["RAM","Registros","ROM"],2],
+["¿Qué tipo de periférico es una tarjeta de red?",["Entrada/salida","Entrada","Salida"],0],
+["¿Qué tipo de periférico es un disco duro?",["Salida","Entrada/salida","Entrada"],1],
+["¿Qué es el soporte de información?",["La lectora de DVD","La CPU","El DVD"],2],
+["¿Qué hace la unidad de E/S?",["Gestiona periféricos","Realiza sumas","Genera el reloj"],0]];
+export const pending=["Representación de información y conversiones","Aritmética binaria y unidades","Software y lenguajes","Tema 2 · Hardware","Tema 3 · Virtualización"];
